@@ -1,0 +1,6 @@
+{
+  "name": "Shistha Adventures & Travels",
+  "description": "Premium Tempo Traveller rentals, Urbania services, and immersive adventure tours across India with comfortable group travel packages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
