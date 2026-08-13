@@ -283,7 +283,7 @@ export const IndiaMap: React.FC = () => {
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                         {currentPackages.map((pkg) => (
                           <motion.div
-                            whileHover={{ y: -3, borderOffset: 1 }}
+                            whileHover={{ y: -3, scale: 1.01 }}
                             key={pkg.id}
                             className="bg-slate-950/75 border border-white/5 rounded-2xl overflow-hidden shadow-md flex flex-col justify-between transition-all duration-300 hover:border-[#38BDF8]/40 hover:shadow-lg hover:shadow-[#38BDF8]/5 group/card"
                           >
