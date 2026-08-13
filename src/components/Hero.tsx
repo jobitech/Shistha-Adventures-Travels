@@ -52,7 +52,7 @@ export const Hero: React.FC = () => {
     <section
       ref={containerRef}
       id="home"
-      className="relative min-h-[98vh] flex items-center justify-center overflow-hidden bg-[#051428] pt-24"
+      className="relative min-h-[94vh] flex items-center justify-center overflow-hidden bg-[#051428] pt-24 sm:pt-28"
     >
       {/* Immersive Scenic Background Image Slideshow */}
       <div className="absolute inset-0 z-0 overflow-hidden">
