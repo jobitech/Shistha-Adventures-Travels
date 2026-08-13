@@ -49,9 +49,13 @@ export const Navbar: React.FC = () => {
   return (
     <nav
       id="main-navbar"
-      className="fixed top-0 left-0 w-full z-50 pt-2 sm:pt-4 transition-all duration-300 relative"
+      className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
+        isScrolled
+          ? 'bg-[#071A35]/85 backdrop-blur-xl border-b border-white/10 shadow-lg shadow-slate-950/20'
+          : 'bg-transparent'
+      }`}
     >
-      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 pt-2 sm:pt-4">
         <div className="transition-all duration-300">
           <div className="flex items-center justify-between gap-2 sm:gap-3">
             <div className="flex items-center justify-between gap-2 min-w-0 w-full sm:flex-1 py-1 sm:py-0">
