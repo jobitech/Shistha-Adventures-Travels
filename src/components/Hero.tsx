@@ -158,7 +158,7 @@ export const Hero: React.FC = () => {
         >
           <Compass className="w-4 h-4 text-[#38BDF8] animate-spin-slow" />
           <span className="text-xs font-mono tracking-[0.2em] font-semibold text-[#38BDF8] uppercase">
-            Explore More. Travel Better.
+            Cars. Cabs. Tours.
           </span>
         </motion.div>
 
@@ -170,7 +170,7 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.8, delay: 0.15 }}
           className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-sans font-extrabold text-white tracking-tight leading-none mb-6 max-w-5xl"
         >
-          Explore India With <br className="hidden md:block"/>
+          Travel India With <br className="hidden md:block"/>
           <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#38BDF8] via-sky-300 to-indigo-400">
             Comfort & Adventure
           </span>
@@ -184,8 +184,7 @@ export const Hero: React.FC = () => {
           transition={{ duration: 0.8, delay: 0.3 }}
           className="text-white/70 text-sm sm:text-base md:text-lg font-sans font-light max-w-3xl leading-relaxed mb-10"
         >
-          Delhi NCR's certified luxury fleet. Top-rated rent provider of premier <span className="text-[#38BDF8] font-semibold">Tempo Traveller in Delhi</span>, <span className="text-[#38BDF8] font-semibold">Gurgaon</span>, <span className="text-[#38BDF8] font-semibold">Haryana</span>, and <span className="text-[#38BDF8] font-semibold">Noida</span>. 
-          Unmatched 12 to 20-seater group rentals and luxury Force Urbania services tailored for family adventures, corporate retreats, and mountain expeditions.
+          Trusted for <span className="text-[#38BDF8] font-semibold">Cars & Cabs</span>, <span className="text-[#38BDF8] font-semibold">Tempo Travellers</span>, and <span className="text-[#38BDF8] font-semibold">pan-India, Bhutan, Nepal tours</span> from Delhi NCR.
         </motion.p>
 
         {/* Action Button Blocks */}
@@ -226,10 +225,10 @@ export const Hero: React.FC = () => {
           className="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 w-full max-w-4xl text-left"
         >
           {[
-            'Premium Seating Guaranteed',
-            'Experienced Mountain Captains',
-            'No Booking Hidden Fees',
-            'Pan India Permit Ready'
+            'Cars & Cabs Available',
+            'Tempo Traveller Rentals',
+            'Pan India, Nepal & Bhutan',
+            'No Hidden Charges'
           ].map((text, idx) => (
             <div key={idx} className="flex items-center space-x-2 bg-white/5 border border-white/5 rounded-xl px-4 py-2.5 backdrop-blur-sm">
               <CheckCircle size={14} className="text-[#38BDF8] flex-shrink-0" />

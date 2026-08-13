@@ -33,6 +33,8 @@ export const BookingForm: React.FC = () => {
     'Jaipur & Udaipur Royal Loop (Rajasthan)',
     'Goa Coastal Exploration (Goa)',
     'Kasol & Kheerganga (Himachal Pradesh)',
+    'Nepal (Kathmandu / Pokhara)',
+    'Bhutan (Paro / Thimphu)',
     'Other Destination (Custom Path)'
   ];
 

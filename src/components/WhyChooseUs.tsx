@@ -8,28 +8,28 @@ const VALUES = [
   {
     id: 'fleet',
     title: 'Modern Fleet',
-    description: 'Every vehicle in our elite Delhi NCR fleet is less than 3 years old and meticulously maintained for absolute tour comfort.',
+    description: 'Well-kept cars, cabs, and Tempo Travellers for comfortable trips.',
     icon: Bus,
     angle: -90, // target angle when selected
   },
   {
     id: 'safety',
     title: 'Safety First',
-    description: 'GPS tracking, certified speed limiters, and professional licensed drivers managing every road mile across India.',
+    description: 'GPS tracking, speed control, and licensed drivers on every route.',
     icon: ShieldCheck,
     angle: -30,
   },
   {
     id: 'adventure',
     title: 'Adventure Experts',
-    description: 'In-depth local knowledge of offbeat routes, hidden valleys, and premium camp coordinates across India.',
+    description: 'Local expertise for hills, hidden spots, and trip planning.',
     icon: Compass,
     angle: 30,
   },
   {
     id: 'support',
     title: 'Instant Support',
-    description: '24/7 high-priority support on WhatsApp directly with our fleet command managers.',
+    description: 'Quick WhatsApp support for quotes and bookings.',
     icon: MessageSquare,
     angle: 90,
   },
@@ -274,7 +274,7 @@ export const WhyChooseUs: React.FC = () => {
                 Why Discerning Travelers Choose Shistha
               </h2>
               <p className="text-white/60 font-sans font-light text-base leading-relaxed">
-                Experience road tours optimized for ultimate safety, comfort, and peace of mind with the top-certified <span className="text-emerald-400 font-semibold font-sans">Tempo Traveller in Delhi</span>, <span className="text-[#38BDF8] font-semibold">Gurgaon</span>, <span className="text-[#38BDF8] font-semibold">Haryana</span>, and <span className="text-[#38BDF8] font-semibold">Noida</span>.
+                Reliable <span className="text-emerald-400 font-semibold font-sans">Cars & Cabs</span>, <span className="text-emerald-400 font-semibold font-sans">Tempo Traveller in Delhi</span>, and outstation tours across India, Nepal, and Bhutan.
               </p>
             </div>
 

@@ -1,4 +1,6 @@
-export const WHATSAPP_NUMBER = '919625333109'; // +91 96253 33109
+export const PRIMARY_CALL_NUMBER = '919625333109'; // +91 96253 33109
+export const SECONDARY_CALL_NUMBER = '919599581651'; // +91 95995 81651
+export const WHATSAPP_NUMBER = PRIMARY_CALL_NUMBER;
 
 export function getGenericWhatsAppURL(): string {
   const text = encodeURIComponent(
@@ -55,5 +57,5 @@ Please share quotation and availability.`;
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
 }
 export function triggerCall(): void {
-  window.location.href = 'tel:+919625333109';
+  window.location.href = `tel:+${PRIMARY_CALL_NUMBER}`;
 }

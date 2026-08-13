@@ -53,7 +53,7 @@ export const Services: React.FC = () => {
             transition={{ delay: 0.2 }}
             className="text-white/60 font-sans text-base sm:text-lg font-light mt-4"
           >
-            Whether it is an off-grid mountain trek, corporate offsite group haul, or a luxury cruise in Force Urbania, we guarantee premium travel and reliable captains.
+            Cars & Cabs, Tempo Travellers, and Force Urbania for city trips, outstation tours, and group travel.
           </motion.p>
         </div>
 

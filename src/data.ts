@@ -264,7 +264,7 @@ export const TESTIMONIALS: Testimonial[] = [
     role: 'Dehradun Family Reunion',
     rating: 5,
     review: 'My grandmothers back support is of highest importance. Shistha travels provided a 12 Seater Tempo Traveller with ultimate maharaja recliners. She felt absolutely zero jerking across the winding roads of Shimla. Phenomenal support!',
-    avatar: img29,
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=80',
   },
 
   {
@@ -289,37 +289,37 @@ export const WHY_CHOOSE_US: WhyChooseUsItem[] = [
   {
     id: 'fleet',
     title: 'Modern Luxury Fleet',
-    description: 'Immaculately maintained Latest Model Tempo Travellers & Force Urbania cruisers. Equipped with Smart TV entertainment and premium Maharaja reclining leather seats.',
+    description: 'Cars & Cabs, Tempo Travellers, and Force Urbania for India, Bhutan, and Nepal tours.',
     iconName: 'Bus',
   },
   {
     id: 'security',
     title: 'Safety First Culture',
-    description: 'All vehicles strictly include dual airbags, ABS braking system, active GPS tracking, and comprehensive fire response toolkits.',
+    description: 'Dual airbags, ABS, GPS tracking, and safety tools in every vehicle.',
     iconName: 'Shield',
   },
   {
     id: 'captains',
     title: 'Expert Mountain Captains',
-    description: 'Our licensed drivers possess a minimum of 10+ years of active experience across tight Himalayan curves, ghats, and heavy highway schedules.',
+    description: 'Experienced drivers for hills, highways, and long routes.',
     iconName: 'Compass',
   },
   {
     id: 'tailored',
     title: '100% Customized Trips',
-    description: 'Plan custom overnight halts, scenic route detours, child-friendly food stops, or custom adventure camp overlays. Your route, your speed.',
+    description: 'Custom stops, route planning, and trip support.',
     iconName: 'Settings',
   },
   {
     id: 'panindia',
     title: 'Pan India Travel Permits',
-    description: 'Hassle-free interstate permits, state taxes, toll clearing, and comprehensive documentation fully managed in advance for smooth crossings.',
+    description: 'Interstate permits plus Bhutan and Nepal route support.',
     iconName: 'Map',
   },
   {
     id: 'support',
     title: 'Instant WhatsApp Support',
-    description: 'No waiting lines or automated robocalls. Connect directly with our operational commanders on WhatsApp with live average response time under 3 minutes.',
+    description: 'Fast WhatsApp support for Cars & Cabs and tours.',
     iconName: 'PhoneCall',
   }
 ];
@@ -328,31 +328,31 @@ export const ROADMAP_STEPS: RoadmapStep[] = [
   {
     step: 1,
     title: 'Choose Destination & Fleet',
-    description: 'Browse our world-class vehicle sizes or decide details of your dream India holiday destination.',
+    description: 'Choose your vehicle and destination.',
     iconName: 'Search',
   },
   {
     step: 2,
     title: 'Inquire on WhatsApp',
-    description: 'With a single click, send us pre-filled traveler requests directly. No signups or rigid payment frames.',
+    description: 'Send your trip details in one click.',
     iconName: 'MessageSquareText',
   },
   {
     step: 3,
     title: 'Obtain Custom Quotation',
-    description: 'Our travel wizard sends you complete clear quotes covering driver bata, toll taxes, and State permit variables.',
+    description: 'Get a clear quote with all charges included.',
     iconName: 'ReceiptText',
   },
   {
     step: 4,
     title: 'Secure the Booking',
-    description: 'A simple token advance via Google Pay, PhonePe or Bank Transfer locks your clean vehicle for the dates requested.',
+    description: 'Confirm with a simple advance payment.',
     iconName: 'CheckCircle2',
   },
   {
     step: 5,
     title: 'Your Adventure Begins!',
-    description: 'Professional vehicle with a highly disciplined driver arrives directly at your doorstep right on schedule.',
+    description: 'Your vehicle arrives on time at your door.',
     iconName: 'SparklingRoad',
   }
 ];

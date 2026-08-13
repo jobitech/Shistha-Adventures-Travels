@@ -4,6 +4,8 @@ import { Hero } from './components/Hero';
 import { Services } from './components/Services';
 import { Pricing } from './components/Pricing';
 import { ParallaxDivider } from './components/ParallaxDivider';
+import { CabsCars } from './components/CabsCars';
+import { FeedbackForm } from './components/FeedbackForm';
 import { Destinations } from './components/Destinations';
 import { WhyChooseUs } from './components/WhyChooseUs';
 import { HowItWorks } from './components/HowItWorks';
@@ -31,6 +33,11 @@ export default function App() {
       {/* 2. Panoramic Hero Scene with dynamic mountain parallax */}
       <Hero />
 
+      {/* 3. Cabs & Cars Section */}
+      {/* (Cab/Car section should come first) */}
+      <CabsCars />
+
+
       {/* 3. Handcrafted Services Grid */}
       <Services />
 
@@ -42,7 +49,7 @@ export default function App() {
         image={parallax1}
         tag="Mountain Peak Passage"
         title="Cruising Towards High Altitudes"
-        subtitle="Embark on high-altitude pass crossings in Manali, Srinagar, and Ladakh. Our state-of-the-art Force Urbania and luxury Maharaja Tempo Travellers feature premium hill-assist capabilities and active mountain suspension."
+        subtitle="Cars & Cabs, Tempo Travellers, and Force Urbania for Manali, Srinagar, and Ladakh."
       />
 
       {/* 5. Picturesque Destinations Covered */}
@@ -59,7 +66,7 @@ export default function App() {
         image={parallax2}
         tag="Geographic Security"
         title="Vetted Drivers & GPS Safe Passages"
-        subtitle="Every vehicle has active GPS tracking and cloud-synced security streams. Rest easy knowing that our drivers are mountain-vetted specialists holding clean credentials over hazardous roads."
+        subtitle="GPS tracking, safe drivers, and secure routes for every trip."
       />
 
       {/* 8. Interactive State Geographic Select Map */}
@@ -70,6 +77,9 @@ export default function App() {
 
       {/* 10. Auto-scrolling Testimonials Loop */}
       <Testimonials />
+
+      {/* 10.5 Feedback Form */}
+      <FeedbackForm />
 
       {/* 11. Interactive Deep-linked WhatsApp Quote Form */}
       <BookingForm />

@@ -223,6 +223,10 @@ export const Pricing: React.FC = () => {
                           <span className="font-semibold text-white">{card.localRate?.km_limit}</span>
                         </li>
                         <li className="flex items-center justify-between">
+                          <span className="text-white/60">Max Clause:</span>
+                          <span className="font-semibold text-white">Maximum 8 hours OR 80 km</span>
+                        </li>
+                        <li className="flex items-center justify-between">
                           <span className="text-white/60">Extra Distance:</span>
                           <span className="font-semibold text-white">{card.localRate?.extra_km}</span>
                         </li>
@@ -282,6 +286,18 @@ export const Pricing: React.FC = () => {
 
         {/* ADDITIONAL CHARGES BAR */}
         <div className="mt-16 bg-gradient-to-r from-slate-900/80 via-[#071A35]/60 to-slate-900/80 border border-white/10 rounded-2xl p-6 sm:p-8">
+          {/* Nepal/Bhutan International Toll & Taxes clause (as per request) */}
+          <div className="mb-6 bg-white/5 border border-white/10 rounded-2xl p-4">
+            <div className="flex items-start space-x-3">
+              <Receipt className="text-[#38BDF8] mt-0.5" size={18} />
+              <div>
+                <h4 className="font-sans font-bold text-white text-sm sm:text-base">Nepal & Bhutan Route Clause</h4>
+                <p className="text-white/60 font-sans text-xs sm:text-sm mt-1">
+                  For international routes (Nepal / Bhutan), add <span className="text-[#38BDF8] font-semibold">₹1500</span> towards tolls + international taxes during quotation.
+                </p>
+              </div>
+            </div>
+          </div>
           <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
             <div className="space-y-1">
               <div className="flex items-center space-x-2">

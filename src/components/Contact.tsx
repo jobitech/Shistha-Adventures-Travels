@@ -3,6 +3,7 @@ import { motion } from 'motion/react';
 import { Phone, Mail, MapPin, Compass } from 'lucide-react';
 import { getGenericWhatsAppURL } from '../utils';
 import { WhatsAppIcon } from './WhatsAppIcon';
+import { PRIMARY_CALL_NUMBER, SECONDARY_CALL_NUMBER } from '../utils';
 
 export const Contact: React.FC = () => {
   return (
@@ -33,7 +34,7 @@ export const Contact: React.FC = () => {
                   Shistha Adventures & Travels
                 </h2>
                 <p className="text-white/60 font-sans font-light text-sm sm:text-base leading-relaxed mt-3">
-                  Our dispatch operations are live 24/7. Get in touch directly to verify vehicle papers, request corporate GST invoicing, or custom-tune Spiti-Ladakh packages.
+                  24/7 call support for Cars & Cabs, Tempo Traveller rentals, Bhutan tours, and Nepal tours.
                 </p>
               </div>
 
@@ -41,7 +42,7 @@ export const Contact: React.FC = () => {
               <div className="space-y-4 pt-2">
                 <a
                   id="contact-details-phone"
-                  href="tel:+919625333109"
+                  href={`tel:+${PRIMARY_CALL_NUMBER}`}
                   className="flex items-center space-x-4 p-4 rounded-2xl bg-white/5 border border-white/5 hover:border-[#38BDF8]/30 transition-all group"
                 >
                   <span className="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-[#38BDF8] group-hover:text-[#071A35] transition-colors">
@@ -50,6 +51,20 @@ export const Contact: React.FC = () => {
                   <div>
                     <span className="text-[10px] font-mono text-white/40 block uppercase">Call Operations</span>
                     <span className="font-sans font-bold text-white text-base sm:text-lg">+91 96253 33109</span>
+                  </div>
+                </a>
+
+                <a
+                  id="contact-details-phone-2"
+                  href={`tel:+${SECONDARY_CALL_NUMBER}`}
+                  className="flex items-center space-x-4 p-4 rounded-2xl bg-white/5 border border-white/5 hover:border-[#38BDF8]/30 transition-all group"
+                >
+                  <span className="p-3 rounded-xl bg-blue-500/10 text-blue-400 group-hover:bg-[#38BDF8] group-hover:text-[#071A35] transition-colors">
+                    <Phone size={18} />
+                  </span>
+                  <div>
+                    <span className="text-[10px] font-mono text-white/40 block uppercase">Call Operations</span>
+                    <span className="font-sans font-bold text-white text-base sm:text-lg">+91 95995 81651</span>
                   </div>
                 </a>
 
@@ -82,11 +97,19 @@ export const Contact: React.FC = () => {
               <div className="flex flex-col sm:flex-row items-center gap-4 pt-4">
                 <a
                   id="contact-cta-call"
-                  href="tel:+919625333109"
+                  href={`tel:+${PRIMARY_CALL_NUMBER}`}
                   className="flex items-center justify-center space-x-2.5 w-full sm:w-auto bg-white/5 hover:bg-white/10 text-white font-semibold font-sans py-3.5 px-6 rounded-2xl border border-white/10 hover:border-white/20 transition-all text-sm"
                 >
                   <Phone size={16} />
                   <span>Call Now</span>
+                </a>
+                <a
+                  id="contact-cta-call-secondary"
+                  href={`tel:+${SECONDARY_CALL_NUMBER}`}
+                  className="flex items-center justify-center space-x-2.5 w-full sm:w-auto bg-white/5 hover:bg-white/10 text-white font-semibold font-sans py-3.5 px-6 rounded-2xl border border-white/10 hover:border-white/20 transition-all text-sm"
+                >
+                  <Phone size={16} />
+                  <span>Call +91 95995 81651</span>
                 </a>
                 <a
                   id="contact-cta-wa"

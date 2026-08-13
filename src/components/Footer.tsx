@@ -1,6 +1,6 @@
 import React from 'react';
 import { Mail, Phone, Compass, ArrowUp, Send } from 'lucide-react';
-import { getGenericWhatsAppURL } from '../utils';
+import { getGenericWhatsAppURL, PRIMARY_CALL_NUMBER, SECONDARY_CALL_NUMBER } from '../utils';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import logo from '../../assets/logo.jpg';
 
@@ -56,13 +56,13 @@ export const Footer: React.FC = () => {
               </div>
             </div>
             <p className="text-white/55 text-xs sm:text-sm font-light max-w-sm leading-relaxed">
-              Premium Tempo Traveller & luxury Force Urbania rentals across India. Custom group travel solutions engineered with high compliance, safety trackers, and expert mountain captains.
+              Cars & Cabs, Tempo Traveller rentals, and Force Urbania tours across India, Nepal, and Bhutan.
             </p>
             
             {/* Tagline */}
             <div className="flex items-center space-x-2 text-[#38BDF8] font-mono text-xs uppercase tracking-widest font-semibold pt-1">
               <Compass size={14} className="animate-spin-slow" />
-              <span>Explore More. Travel Better.</span>
+              <span>Cars. Cabs. Tours.</span>
             </div>
           </div>
 
@@ -90,8 +90,14 @@ export const Footer: React.FC = () => {
             <ul className="space-y-3 font-sans text-xs sm:text-sm text-white/70">
               <li className="flex items-center space-x-3">
                 <Phone size={14} className="text-[#38BDF8] flex-shrink-0" />
-                <a href="tel:+919625333109" className="hover:text-white transition-colors font-mono">
+                <a href={`tel:+${PRIMARY_CALL_NUMBER}`} className="hover:text-white transition-colors font-mono">
                   +91 96253 33109
+                </a>
+              </li>
+              <li className="flex items-center space-x-3">
+                <Phone size={14} className="text-[#38BDF8] flex-shrink-0" />
+                <a href={`tel:+${SECONDARY_CALL_NUMBER}`} className="hover:text-white transition-colors font-mono">
+                  +91 95995 81651
                 </a>
               </li>
               <li className="flex items-center space-x-3">
